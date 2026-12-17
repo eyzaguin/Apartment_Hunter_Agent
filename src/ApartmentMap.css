@@ -1,0 +1,127 @@
+.apartment-map-panel {
+  margin: 20px 0 24px;
+  padding: 18px;
+  border: 1px solid #e1e8f0;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.045);
+}
+
+.apartment-map-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.apartment-map-heading .eyebrow {
+  margin: 0 0 4px;
+}
+
+.apartment-map-heading h3 {
+  margin: 0;
+  color: #1e293b;
+  font-size: 18px;
+}
+
+.apartment-map-heading p:not(.eyebrow) {
+  margin: 5px 0 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.apartment-map-count {
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.apartment-map {
+  z-index: 0;
+  width: 100%;
+  height: 390px;
+  border-radius: 10px;
+  background: #e8eef3;
+}
+
+.apartment-map-empty {
+  margin: 0;
+  padding: 18px;
+  border-radius: 9px;
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.apartment-map-attribution-note {
+  margin: 8px 0 0;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.apartment-map-attribution-note a {
+  color: #1d4ed8;
+}
+
+.apartment-map-price-icon {
+  border: 0;
+  background: transparent;
+}
+
+.apartment-map-price-icon span {
+  display: grid;
+  min-width: 64px;
+  height: 31px;
+  place-items: center;
+  padding: 0 8px;
+  border: 2px solid #fff;
+  border-radius: 999px;
+  background: #1d4ed8;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.28);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.apartment-map-popup {
+  display: grid;
+  min-width: 180px;
+  gap: 5px;
+  color: #334155;
+  font-size: 12px;
+}
+
+.apartment-map-popup strong {
+  color: #0f172a;
+  font-size: 13px;
+}
+
+.apartment-map-popup b {
+  color: #1d4ed8;
+}
+
+.apartment-map-popup a {
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .apartment-map-panel {
+    padding: 13px;
+  }
+
+  .apartment-map {
+    height: 310px;
+  }
+
+  .apartment-map-count {
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+}
